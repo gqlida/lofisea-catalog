@@ -1,34 +1,23 @@
 {
-  "version": 2,
-  "updatedAt": "2026-11-28T15:38:16+08:00",
+  "version": 3,
+  "updatedAt": "2026-11-29T13:05:22+08:00",
   "tracks": [
     {
-      "id": "purrple-cat-up-all-night-a-short-walk-with-you",
-      "title": "A Short Walk With You",
+      "id": "purrple-cat-just-relax-beach-resort",
+      "title": "Beach Resort",
       "artist": "Purrple Cat",
-      "album": "Up All Night",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/01-a-short-walk-with-you-7bf921df0add525f.mp3",
-      "durationSec": 91.246,
+      "album": "Just Relax",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/justrelax-beach-resort-1dd2d11a9a9e6c85.mp3",
+      "durationSec": 130.168,
       "license": {
         "spdx": "CC-BY-4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "sourceUrl": "https://purrplecat.itch.io/up-all-night",
-      "attributionText": "Music: “A Short Walk With You” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night"
-    },
-    {
-      "id": "purrple-cat-pelagic-journey-sunlit-shore",
-      "title": "Sunlit Shore",
-      "artist": "Purrple Cat & Ai Means Love.",
-      "album": "Pelagic Journey",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/pelagic-sunlit-shore-38f71052ecf6d833.mp3",
-      "durationSec": 132.963,
-      "license": {
-        "spdx": "CC-BY-4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "sourceUrl": "https://purrplecat.itch.io/pelagic-journey",
-      "attributionText": "Music: “Sunlit Shore” by Purrple Cat & Ai Means Love. (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/pelagic-journey"
+      "sourceUrl": "https://purrplecat.itch.io/just-relax",
+      "attributionText": "Music: “Beach Resort” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/just-relax",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
     },
     {
       "id": "holizna-lofi-and-chill-something-in-the-air",
@@ -42,7 +31,129 @@
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/something-in-the-air",
-      "attributionText": "Music: “Something In the Air” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/something-in-the-air"
+      "attributionText": "Music: “Something In the Air” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/something-in-the-air",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-up-all-night-a-short-walk-with-you",
+      "title": "A Short Walk With You",
+      "artist": "Purrple Cat",
+      "album": "Up All Night",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/01-a-short-walk-with-you-7bf921df0add525f.mp3",
+      "durationSec": 91.246,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/up-all-night",
+      "attributionText": "Music: “A Short Walk With You” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "scott-buckley-meanwhile",
+      "title": "Meanwhile",
+      "artist": "Scott Buckley",
+      "album": "Creative Commons Music Library",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/buckley-meanwhile-39fd49bfb138bcee.mp3",
+      "durationSec": 325.878,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://www.scottbuckley.com.au/library/meanwhile/",
+      "attributionText": "Music: “Meanwhile” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/meanwhile/",
+      "style": "ambient",
+      "mood": "calm",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-ocean-memory-ocean-memory",
+      "title": "Ocean Memory",
+      "artist": "HoliznaCC0",
+      "album": "OCEAN MEMORY ( Lo-fi Chill )",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-ocean-memory-6121e8621b6d7894.mp3",
+      "durationSec": 150.84,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/ocean-memory",
+      "attributionText": "Music: “Ocean Memory” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/ocean-memory",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-just-relax-just-relax",
+      "title": "Just Relax",
+      "artist": "Purrple Cat",
+      "album": "Just Relax",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/justrelax-just-relax-23425888e65f50ad.mp3",
+      "durationSec": 212.793,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/just-relax",
+      "attributionText": "Music: “Just Relax” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/just-relax",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-lofi-and-chill-creature-comforts",
+      "title": "Creature Comforts",
+      "artist": "HoliznaCC0",
+      "album": "Lo-fi And Chill",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-creature-comforts-07982da35ea272ff.mp3",
+      "durationSec": 174.84,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/creature-comforts",
+      "attributionText": "Music: “Creature Comforts” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/creature-comforts",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-pelagic-journey-sunlit-shore",
+      "title": "Sunlit Shore",
+      "artist": "Purrple Cat & Ai Means Love.",
+      "album": "Pelagic Journey",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/pelagic-sunlit-shore-38f71052ecf6d833.mp3",
+      "durationSec": 132.963,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/pelagic-journey",
+      "attributionText": "Music: “Sunlit Shore” by Purrple Cat & Ai Means Love. (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/pelagic-journey",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-summer-air-august-never-lasts",
+      "title": "August Never Lasts",
+      "artist": "HoliznaCC0",
+      "album": "Summer Air ( Lo-fi )",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-august-never-lasts-4d21118ad4d45347.mp3",
+      "durationSec": 158.088,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/august-never-lasts",
+      "attributionText": "Music: “August Never Lasts” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/august-never-lasts",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
     },
     {
       "id": "scott-buckley-in-this-moment",
@@ -56,35 +167,27 @@
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "sourceUrl": "https://www.scottbuckley.com.au/library/in-this-moment/",
-      "attributionText": "Music: “In This Moment” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/in-this-moment/"
+      "attributionText": "Music: “In This Moment” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/in-this-moment/",
+      "style": "ambient",
+      "mood": "calm",
+      "energy": "low"
     },
     {
-      "id": "purrple-cat-up-all-night-lets-go-shopping",
-      "title": "Let's Go Shopping",
+      "id": "purrple-cat-just-relax-road-trip",
+      "title": "Road Trip",
       "artist": "Purrple Cat",
-      "album": "Up All Night",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/02-lets-go-shopping-85e45d6f1ae57006.mp3",
-      "durationSec": 116.219,
+      "album": "Just Relax",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/justrelax-road-trip-698cccdb8da87b64.mp3",
+      "durationSec": 117.995,
       "license": {
         "spdx": "CC-BY-4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
-      "sourceUrl": "https://purrplecat.itch.io/up-all-night",
-      "attributionText": "Music: “Let's Go Shopping” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night"
-    },
-    {
-      "id": "purrple-cat-pelagic-journey-beach-bonfire",
-      "title": "Beach Bonfire",
-      "artist": "Purrple Cat & Ai Means Love.",
-      "album": "Pelagic Journey",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/pelagic-beach-bonfire-dea471746dace84b.mp3",
-      "durationSec": 182.753,
-      "license": {
-        "spdx": "CC-BY-4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "sourceUrl": "https://purrplecat.itch.io/pelagic-journey",
-      "attributionText": "Music: “Beach Bonfire” by Purrple Cat & Ai Means Love. (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/pelagic-journey"
+      "sourceUrl": "https://purrplecat.itch.io/just-relax",
+      "attributionText": "Music: “Road Trip” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/just-relax",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
     },
     {
       "id": "holizna-lofi-and-chill-morning-coffee",
@@ -98,35 +201,146 @@
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/morning-coffee",
-      "attributionText": "Music: “Morning Coffee” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/morning-coffee"
+      "attributionText": "Music: “Morning Coffee” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/morning-coffee",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
     },
     {
-      "id": "purrple-cat-up-all-night-i-thought-wed-be-friends-forever",
-      "title": "I Thought We'd Be Friends Forever",
+      "id": "purrple-cat-up-all-night-lets-go-shopping",
+      "title": "Let's Go Shopping",
       "artist": "Purrple Cat",
       "album": "Up All Night",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/03-i-thought-wed-be-friends-forever-2b00fde9c3a58fd0.mp3",
-      "durationSec": 139.128,
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/02-lets-go-shopping-85e45d6f1ae57006.mp3",
+      "durationSec": 116.219,
       "license": {
         "spdx": "CC-BY-4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "sourceUrl": "https://purrplecat.itch.io/up-all-night",
-      "attributionText": "Music: “I Thought We'd Be Friends Forever” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night"
+      "attributionText": "Music: “Let's Go Shopping” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
     },
     {
-      "id": "purrple-cat-pelagic-journey-pelagic-journey",
-      "title": "Pelagic Journey",
+      "id": "holizna-ocean-memory-currents-we-used-to-know",
+      "title": "Currents We Used to Know",
+      "artist": "HoliznaCC0",
+      "album": "OCEAN MEMORY ( Lo-fi Chill )",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-currents-we-used-to-know-df71b9d52be79e0d.mp3",
+      "durationSec": 202.392,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/currents-we-used-to-know",
+      "attributionText": "Music: “Currents We Used to Know” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/currents-we-used-to-know",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-just-relax-disassociate",
+      "title": "Disassociate",
+      "artist": "Purrple Cat",
+      "album": "Just Relax",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/justrelax-disassociate-5e5dbc2d8a735f6a.mp3",
+      "durationSec": 179.331,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/just-relax",
+      "attributionText": "Music: “Disassociate” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/just-relax",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "scott-buckley-cicadas",
+      "title": "Cicadas",
+      "artist": "Scott Buckley",
+      "album": "Creative Commons Music Library",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/buckley-cicadas-6260cfd4c5bd02b6.mp3",
+      "durationSec": 393.247,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://www.scottbuckley.com.au/library/cicadas/",
+      "attributionText": "Music: “Cicadas” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/cicadas/",
+      "style": "ambient",
+      "mood": "calm",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-lofi-and-chill-plants",
+      "title": "Plants",
+      "artist": "HoliznaCC0",
+      "album": "Lo-fi And Chill",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-plants-c8c4e0c09a3885c6.mp3",
+      "durationSec": 232.56,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/plantsmp3",
+      "attributionText": "Music: “Plants” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/plantsmp3",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-pelagic-journey-beach-bonfire",
+      "title": "Beach Bonfire",
       "artist": "Purrple Cat & Ai Means Love.",
       "album": "Pelagic Journey",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/pelagic-pelagic-journey-146a6d0cea8ff4bf.mp3",
-      "durationSec": 160.496,
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/pelagic-beach-bonfire-dea471746dace84b.mp3",
+      "durationSec": 182.753,
       "license": {
         "spdx": "CC-BY-4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "sourceUrl": "https://purrplecat.itch.io/pelagic-journey",
-      "attributionText": "Music: “Pelagic Journey” by Purrple Cat & Ai Means Love. (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/pelagic-journey"
+      "attributionText": "Music: “Beach Bonfire” by Purrple Cat & Ai Means Love. (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/pelagic-journey",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-summer-air-faded-in-the-sunlight",
+      "title": "Faded in the Sunlight",
+      "artist": "HoliznaCC0",
+      "album": "Summer Air ( Lo-fi )",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-faded-in-the-sunlight-0262718d6091a8a4.mp3",
+      "durationSec": 178.248,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/faded-in-the-sunlight",
+      "attributionText": "Music: “Faded in the Sunlight” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/faded-in-the-sunlight",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-just-relax-foggy-window",
+      "title": "Foggy Window",
+      "artist": "Purrple Cat",
+      "album": "Just Relax",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/justrelax-foggy-window-286c835bed559795.mp3",
+      "durationSec": 192.81,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/just-relax",
+      "attributionText": "Music: “Foggy Window” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/just-relax",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
     },
     {
       "id": "holizna-lofi-and-chill-a-little-shade",
@@ -140,7 +354,10 @@
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/a-little-shade",
-      "attributionText": "Music: “A Little Shade” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/a-little-shade"
+      "attributionText": "Music: “A Little Shade” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/a-little-shade",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
     },
     {
       "id": "scott-buckley-unraveling",
@@ -154,35 +371,146 @@
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "sourceUrl": "https://www.scottbuckley.com.au/library/unraveling/",
-      "attributionText": "Music: “Unraveling” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/unraveling/"
+      "attributionText": "Music: “Unraveling” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/unraveling/",
+      "style": "ambient",
+      "mood": "calm",
+      "energy": "low"
     },
     {
-      "id": "purrple-cat-up-all-night-it-was-just-a-dream",
-      "title": "It Was Just A Dream",
+      "id": "purrple-cat-up-all-night-i-thought-wed-be-friends-forever",
+      "title": "I Thought We'd Be Friends Forever",
       "artist": "Purrple Cat",
       "album": "Up All Night",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/04-it-was-just-a-dream-25925f4c85a3c753.mp3",
-      "durationSec": 148.062,
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/03-i-thought-wed-be-friends-forever-2b00fde9c3a58fd0.mp3",
+      "durationSec": 139.128,
       "license": {
         "spdx": "CC-BY-4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "sourceUrl": "https://purrplecat.itch.io/up-all-night",
-      "attributionText": "Music: “It Was Just A Dream” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night"
+      "attributionText": "Music: “I Thought We'd Be Friends Forever” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
     },
     {
-      "id": "purrple-cat-pelagic-journey-bubbles",
-      "title": "Bubbles",
+      "id": "holizna-ocean-memory-washed-up",
+      "title": "Washed Up",
+      "artist": "HoliznaCC0",
+      "album": "OCEAN MEMORY ( Lo-fi Chill )",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-washed-up-d75e34dea40ec7d7.mp3",
+      "durationSec": 234.624,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/washed-up",
+      "attributionText": "Music: “Washed Up” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/washed-up",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-just-relax-quiet-night",
+      "title": "Quiet Night",
+      "artist": "Purrple Cat",
+      "album": "Just Relax",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/justrelax-quiet-night-8b61efd8288ac063.mp3",
+      "durationSec": 242.86,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/just-relax",
+      "attributionText": "Music: “Quiet Night” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/just-relax",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-lofi-and-chill-vintage",
+      "title": "Vintage",
+      "artist": "HoliznaCC0",
+      "album": "Lo-fi And Chill",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-vintage-42039b4362a0c8fa.mp3",
+      "durationSec": 173.976,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/vintagemp3",
+      "attributionText": "Music: “Vintage” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/vintagemp3",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-pelagic-journey-pelagic-journey",
+      "title": "Pelagic Journey",
       "artist": "Purrple Cat & Ai Means Love.",
       "album": "Pelagic Journey",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/pelagic-bubbles-d8ee668f88ddcd84.mp3",
-      "durationSec": 171.651,
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/pelagic-pelagic-journey-146a6d0cea8ff4bf.mp3",
+      "durationSec": 160.496,
       "license": {
         "spdx": "CC-BY-4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "sourceUrl": "https://purrplecat.itch.io/pelagic-journey",
-      "attributionText": "Music: “Bubbles” by Purrple Cat & Ai Means Love. (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/pelagic-journey"
+      "attributionText": "Music: “Pelagic Journey” by Purrple Cat & Ai Means Love. (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/pelagic-journey",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "scott-buckley-cirrus",
+      "title": "Cirrus",
+      "artist": "Scott Buckley",
+      "album": "Creative Commons Music Library",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/buckley-cirrus-020b1e913bfc263c.mp3",
+      "durationSec": 418.429,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://www.scottbuckley.com.au/library/cirrus/",
+      "attributionText": "Music: “Cirrus” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/cirrus/",
+      "style": "ambient",
+      "mood": "calm",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-summer-air-roof-tops",
+      "title": "Roof Tops",
+      "artist": "HoliznaCC0",
+      "album": "Summer Air ( Lo-fi )",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-roof-tops-f6e619fbfdc0898c.mp3",
+      "durationSec": 214.464,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/roof-tops",
+      "attributionText": "Music: “Roof Tops” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/roof-tops",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-just-relax-getting-a-haircut",
+      "title": "Getting a Haircut",
+      "artist": "Purrple Cat",
+      "album": "Just Relax",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/justrelax-getting-a-haircut-84291dc13dac7513.mp3",
+      "durationSec": 210.469,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/just-relax",
+      "attributionText": "Music: “Getting a Haircut” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/just-relax",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
     },
     {
       "id": "holizna-lofi-and-chill-autumn",
@@ -196,63 +524,44 @@
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/autumn",
-      "attributionText": "Music: “Autumn” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/autumn"
+      "attributionText": "Music: “Autumn” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/autumn",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
     },
     {
-      "id": "purrple-cat-up-all-night-my-cookie-fell-apart",
-      "title": "My Cookie Fell Apart",
+      "id": "purrple-cat-up-all-night-it-was-just-a-dream",
+      "title": "It Was Just A Dream",
       "artist": "Purrple Cat",
       "album": "Up All Night",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/05-my-cookie-fell-apart-8c3f6d4ebb03976a.mp3",
-      "durationSec": 122.358,
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/04-it-was-just-a-dream-25925f4c85a3c753.mp3",
+      "durationSec": 148.062,
       "license": {
         "spdx": "CC-BY-4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "sourceUrl": "https://purrplecat.itch.io/up-all-night",
-      "attributionText": "Music: “My Cookie Fell Apart” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night"
+      "attributionText": "Music: “It Was Just A Dream” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
     },
     {
-      "id": "purrple-cat-pelagic-journey-swimming-with-whales",
-      "title": "Swimming With Whales",
-      "artist": "Purrple Cat & Ai Means Love.",
-      "album": "Pelagic Journey",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/pelagic-swimming-with-whales-21fff3449ef4a8d4.mp3",
-      "durationSec": 200.464,
-      "license": {
-        "spdx": "CC-BY-4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "sourceUrl": "https://purrplecat.itch.io/pelagic-journey",
-      "attributionText": "Music: “Swimming With Whales” by Purrple Cat & Ai Means Love. (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/pelagic-journey"
-    },
-    {
-      "id": "holizna-lofi-and-chill-seasons-change",
-      "title": "Seasons Change",
+      "id": "holizna-ocean-memory-cold-salt-water",
+      "title": "Cold (Salt) Water",
       "artist": "HoliznaCC0",
-      "album": "Lo-fi And Chill",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/holizna-seasons-change-09b74a5896fc1e7e.mp3",
-      "durationSec": 135.504,
+      "album": "OCEAN MEMORY ( Lo-fi Chill )",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-cold-salt-water-ba704ac13eb3b5dd.mp3",
+      "durationSec": 153.384,
       "license": {
         "spdx": "CC0-1.0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
-      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/seasons-change",
-      "attributionText": "Music: “Seasons Change” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/seasons-change"
-    },
-    {
-      "id": "purrple-cat-up-all-night-cold-and-rainy",
-      "title": "Cold & Rainy",
-      "artist": "Purrple Cat",
-      "album": "Up All Night",
-      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/06-cold-and-rainy-8374cdb544d12148.mp3",
-      "durationSec": 163.37,
-      "license": {
-        "spdx": "CC-BY-4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "sourceUrl": "https://purrplecat.itch.io/up-all-night",
-      "attributionText": "Music: “Cold & Rainy” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night"
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/cold-salt-water",
+      "attributionText": "Music: “Cold (Salt) Water” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/cold-salt-water",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
     },
     {
       "id": "scott-buckley-memories-of-stone",
@@ -266,7 +575,265 @@
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "sourceUrl": "https://www.scottbuckley.com.au/library/memories-of-stone/",
-      "attributionText": "Music: “Memories Of Stone” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/memories-of-stone/"
+      "attributionText": "Music: “Memories Of Stone” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/memories-of-stone/",
+      "style": "ambient",
+      "mood": "calm",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-just-relax-the-golden-ratio",
+      "title": "The Golden Ratio",
+      "artist": "Purrple Cat",
+      "album": "Just Relax",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/justrelax-the-golden-ratio-17eaeb508ba5640c.mp3",
+      "durationSec": 95.347,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/just-relax",
+      "attributionText": "Music: “The Golden Ratio” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/just-relax",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-lofi-and-chill-mundane",
+      "title": "Mundane",
+      "artist": "HoliznaCC0",
+      "album": "Lo-fi And Chill",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-mundane-fd30c4d94e07073a.mp3",
+      "durationSec": 158.088,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/mundane",
+      "attributionText": "Music: “Mundane” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/mundane",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-pelagic-journey-bubbles",
+      "title": "Bubbles",
+      "artist": "Purrple Cat & Ai Means Love.",
+      "album": "Pelagic Journey",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/pelagic-bubbles-d8ee668f88ddcd84.mp3",
+      "durationSec": 171.651,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/pelagic-journey",
+      "attributionText": "Music: “Bubbles” by Purrple Cat & Ai Means Love. (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/pelagic-journey",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-summer-air-summer-felt-longer-then",
+      "title": "Summer Felt Longer Then",
+      "artist": "HoliznaCC0",
+      "album": "Summer Air ( Lo-fi )",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-summer-felt-longer-then-fa615bf095ca2cbf.mp3",
+      "durationSec": 227.976,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/summer-felt-longer-then",
+      "attributionText": "Music: “Summer Felt Longer Then” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/summer-felt-longer-then",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-just-relax-riding-my-bike-to-the-end-of-the-world",
+      "title": "Riding My Bike to the End of the World",
+      "artist": "Purrple Cat",
+      "album": "Just Relax",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/justrelax-riding-my-bike-to-the-end-of-the-world-256d0bbba88ad7dc.mp3",
+      "durationSec": 113.345,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/just-relax",
+      "attributionText": "Music: “Riding My Bike to the End of the World” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/just-relax",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "scott-buckley-moonlight",
+      "title": "Moonlight",
+      "artist": "Scott Buckley",
+      "album": "Creative Commons Music Library",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/buckley-moonlight-7feb8c703983dbdf.mp3",
+      "durationSec": 254.38,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://www.scottbuckley.com.au/library/moonlight/",
+      "attributionText": "Music: “Moonlight” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/moonlight/",
+      "style": "ambient",
+      "mood": "calm",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-lofi-and-chill-seasons-change",
+      "title": "Seasons Change",
+      "artist": "HoliznaCC0",
+      "album": "Lo-fi And Chill",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/holizna-seasons-change-09b74a5896fc1e7e.mp3",
+      "durationSec": 135.504,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/seasons-change",
+      "attributionText": "Music: “Seasons Change” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/seasons-change",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-up-all-night-my-cookie-fell-apart",
+      "title": "My Cookie Fell Apart",
+      "artist": "Purrple Cat",
+      "album": "Up All Night",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/05-my-cookie-fell-apart-8c3f6d4ebb03976a.mp3",
+      "durationSec": 122.358,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/up-all-night",
+      "attributionText": "Music: “My Cookie Fell Apart” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-ocean-memory-i-dont-understand-a-thing",
+      "title": "I Don't Understand A Thing",
+      "artist": "HoliznaCC0",
+      "album": "OCEAN MEMORY ( Lo-fi Chill )",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-i-dont-understand-a-thing-48195db3305584e8.mp3",
+      "durationSec": 164.592,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/i-dont-understand-a-thing",
+      "attributionText": "Music: “I Don't Understand A Thing” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/i-dont-understand-a-thing",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-just-relax-look-on-the-bright-side",
+      "title": "Look on the Bright Side",
+      "artist": "Purrple Cat",
+      "album": "Just Relax",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/justrelax-look-on-the-bright-side-1499d0269afbf541.mp3",
+      "durationSec": 163.03,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/just-relax",
+      "attributionText": "Music: “Look on the Bright Side” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/just-relax",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-lofi-and-chill-happy-but-a-little-off",
+      "title": "Happy, but a little off",
+      "artist": "HoliznaCC0",
+      "album": "Lo-fi And Chill",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-happy-but-a-little-off-973dd808b62156a8.mp3",
+      "durationSec": 117.312,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/happy-but-a-little-off",
+      "attributionText": "Music: “Happy, but a little off” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/happy-but-a-little-off",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "scott-buckley-solace",
+      "title": "Solace",
+      "artist": "Scott Buckley",
+      "album": "Creative Commons Music Library",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/buckley-solace-bb54696d9b49e60d.mp3",
+      "durationSec": 356.389,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://www.scottbuckley.com.au/library/solace/",
+      "attributionText": "Music: “Solace” by Scott Buckley (https://www.scottbuckley.com.au), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://www.scottbuckley.com.au/library/solace/",
+      "style": "ambient",
+      "mood": "calm",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-pelagic-journey-swimming-with-whales",
+      "title": "Swimming With Whales",
+      "artist": "Purrple Cat & Ai Means Love.",
+      "album": "Pelagic Journey",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.1.0/pelagic-swimming-with-whales-21fff3449ef4a8d4.mp3",
+      "durationSec": 200.464,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/pelagic-journey",
+      "attributionText": "Music: “Swimming With Whales” by Purrple Cat & Ai Means Love. (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/pelagic-journey",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
+    },
+    {
+      "id": "holizna-summer-air-the-last-long-day",
+      "title": "The Last Long Day",
+      "artist": "HoliznaCC0",
+      "album": "Summer Air ( Lo-fi )",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.2.0/holizna-the-last-long-day-dfbbe05c9b010e15.mp3",
+      "durationSec": 144.552,
+      "license": {
+        "spdx": "CC0-1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "sourceUrl": "https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/the-last-long-day",
+      "attributionText": "Music: “The Last Long Day” by HoliznaCC0, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Source: https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/the-last-long-day",
+      "style": "lo-fi",
+      "mood": "chill",
+      "energy": "low"
+    },
+    {
+      "id": "purrple-cat-up-all-night-cold-and-rainy",
+      "title": "Cold & Rainy",
+      "artist": "Purrple Cat",
+      "album": "Up All Night",
+      "audioUrl": "https://github.com/gqlida/lofisea-catalog/releases/download/v1.0.0/06-cold-and-rainy-8374cdb544d12148.mp3",
+      "durationSec": 163.37,
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "sourceUrl": "https://purrplecat.itch.io/up-all-night",
+      "attributionText": "Music: “Cold & Rainy” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
     },
     {
       "id": "purrple-cat-up-all-night-up-all-night",
@@ -280,7 +847,10 @@
         "url": "https://creativecommons.org/licenses/by/4.0/"
       },
       "sourceUrl": "https://purrplecat.itch.io/up-all-night",
-      "attributionText": "Music: “Up All Night” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night"
+      "attributionText": "Music: “Up All Night” by Purrple Cat (https://purrplecat.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source: https://purrplecat.itch.io/up-all-night",
+      "style": "lo-fi",
+      "mood": "relaxing",
+      "energy": "low"
     }
   ]
 }
